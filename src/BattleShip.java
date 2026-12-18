@@ -18,7 +18,6 @@ public class BattleShip {
         initBoard(playerBoard);
         initBoard(computerBoard);
 
-        // 1. Расставляем корабли (по 3 штуки)
         System.out.println("=== МОРСКОЙ БОЙ: РАССТАНОВКА ===");
         placePlayerShips(playerBoard, scanner, 3);
         placeComputerShips(computerBoard, random, 3);
@@ -31,13 +30,13 @@ public class BattleShip {
             System.out.println("\n--- ТВОЁ ПОЛЕ ---");
             printBoard(playerBoard, false);
             System.out.println("--- ПОЛЕ КОМПЬЮТЕРА ---");
-            printBoard(computerBoard, true); // true = прячем корабли компа
+            printBoard(computerBoard, true);
 
             while (true) {
                 System.out.print("Твой выстрел (строка и столбец 0-9 через пробел): ");
                 if (!scanner.hasNextInt()) {
                     System.out.println("Эй, вводи цифры, а не буквы! Попробуй ещё раз.");
-                    scanner.next(); // сжираем мусор из буфера
+                    scanner.next();
                     continue;
                 }
                 int r = scanner.nextInt();
